@@ -32,7 +32,7 @@ Optional checks for developers: `npm run test` runs the unit tests. `npm run tes
 3. To update an existing site and keep its address: open the site on app.netlify.com, go to **Deploys**, and drag the `dist` folder into the box. For a brand-new site, drag it onto https://app.netlify.com/drop.
 4. Open the address once on the testing computer. After that it also works offline.
 
-If your site address is not `monitortesting.netlify.app`, change `VITE_SITE_URL` in the `.env` file and build again (it makes link previews show the right picture).
+If your site address is not `monitortesting.netlify.app`, set `VITE_SITE_URL=https://your-site-address` in a file called `.env` in this folder and build again (it makes link previews show the right picture). Git ignores `.env`, so if you downloaded this from GitHub, create the file first.
 
 ## Deploy via GitHub
 
